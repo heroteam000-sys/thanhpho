@@ -1,0 +1,23 @@
+THÀNH PHỐ THÔNG MINH — HƯỚNG DẪN BẢN 12 AVATAR VÀ QUẢN LÍ CÂU HỎI
+
+1. CÁCH ĐĂNG TRÒ CHƠI
+Giải nén tệp ZIP. Trong kho GitHub của trò thành phố, tải các tệp bên trong lên cùng một cấp; index.html, các tệp .js, .css và .png nằm cùng thư mục. Nhấn Commit changes. Với kho mới, bật Settings → Pages → Deploy from a branch → main → /(root) → Save. Không đăng đè vào kho trò Hộ chiếu. Trước khi cập nhật kho thành phố đã có, nên tải bản sao kho cũ.
+QUAN TRỌNG: Gói ban đầu chứa thu-vien-giao-vien.js trống. Nếu đã công bố bộ câu hỏi riêng trước đó, sao lưu tệp này trước khi thay toàn bộ gói, rồi khôi phục phiên bản câu hỏi đã công bố, tránh ghi đè bộ câu hỏi riêng.
+
+2. HỌC SINH CHƠI
+Trang đầu chọn Người chơi mới, hoặc chọn Tìm thành phố đã lưu. Nhập tên hoặc biệt danh, lớp và khối 3/4/5, mức chơi; chọn một trong 12 hình đại diện. Từng công trình gồm 10 câu, chia 5 dạng: ghép đôi, đúng–sai, nghe chọn, tình huống, quan sát hình. Đạt ngưỡng mức chơi sẽ nhận chứng nhận có hình đã chọn. Lưu ý trang thành quả là phần động viên trong trò chơi, không phải chứng nhận chính thức của nhà trường.
+Khởi động: từ 5/10. Khám phá: từ 7/10. Chinh phục: từ 9/10. Có thể chơi lại, không mất điểm cao nhất và công trình đã đạt. Giọng tiếng Anh tùy thiết bị; nếu không có giọng tiếng Anh, nút nghe có thể không phát được.
+
+3. QUẢN LÍ CÂU HỎI
+- Tạo người chơi có tên admin, điền lớp và chọn khối; vào thành phố, chọn Quản lí câu hỏi. Tên admin KHÔNG PHẢI MẬT KHẨU, người khác cũng có thể nhập admin; không dùng để bảo mật hay dữ liệu nhạy cảm.
+- Chọn dạng: Tình huống, Đúng–sai, Ghép đôi, Nghe và chọn hoặc Quan sát hình. Với Đúng–sai chọn thêm lĩnh vực. Chọn Sửa hoặc điền mới rồi nhấn Lưu. Đáp án đầu tiên trong form là đáp án đúng; ghép đôi gồm 3 cặp. Câu quan sát dùng emoji hoặc chữ city để chọn tranh thành phố minh họa.
+- Bản sửa được lưu và dùng ngay trên trình duyệt hiện tại. Trò chơi bốc 10 câu ngẫu nhiên, nên câu mới không chắc xuất hiện ngay. Mỗi dạng phải còn ít nhất 2 mục; 3 khối phải có ít nhất 2 câu đúng–sai để trò chơi hoạt động.
+- Để học sinh trên máy KHÁC dùng: chọn Xuất tệp công bố, tải thu-vien-giao-vien.js về, rồi tải tệp này lên cùng thư mục index.html trên GitHub để thay tệp cũ. Sau khi GitHub Pages cập nhật, mở lại hoặc tải lại trang trên máy học sinh. Tệp đó chứa toàn bộ ngân hàng do admin đã lưu.
+- Dùng Sao lưu JSON để giữ bản dự phòng và Nhập bản sao lưu khi cần. Nhập sẽ thay toàn bộ bản nháp trên máy, hãy sao lưu trước.
+- Một trình duyệt đã có bản nháp ngân hàng riêng sẽ tiếp tục ưu tiên bản nháp đó; tệp mới công bố không tự ghi đè bản nháp, tránh làm mất chỉnh sửa. Dữ liệu không tự đồng bộ hai chiều và có thể mất nếu xóa dữ liệu trình duyệt.
+
+4. BẢO VỆ DỮ LIỆU VÀ NỘI DUNG
+Kết quả người chơi và bản nháp câu hỏi chỉ lưu trên từng trình duyệt, không đồng bộ, có thể mất khi xóa dữ liệu hoặc đổi thiết bị. Người dùng chung máy có thể thấy tên, lớp và thành tích; không nhập số điện thoại, địa chỉ hoặc dữ liệu nhạy cảm. Hồ sơ cũ trên cùng địa chỉ và trình duyệt được tiếp tục đọc; các avatar cũ số 13–18 được hiển thị mặc định bằng avatar đầu tiên do bản này dùng bộ 12 ảnh.
+Nội dung là bộ câu hỏi mẫu, chưa phải bộ Blooket của thầy; giáo viên cần rà soát tính chính xác trước khi công bố. Tranh thành phố là minh họa.
+
+Thực hiện: Trần Thị Quỳnh Trâm – Hồ Thị Cẩm Diêu.
